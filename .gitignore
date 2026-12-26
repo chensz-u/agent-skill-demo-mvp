@@ -24,22 +24,19 @@ data/*.db-wal
 
 # Local agent workspaces and temporary render artifacts
 .worktrees/
+.workbuddy/
+.claude/
+.codex/
+.codex-*/
+.playwright-cli/
 tmp/
+tmp_*.py
+*交接*.md
 
 # Non-demo PDFs, Documents & Images (Untracked)
 *.pdf
+*.bundle
 会议图片/
 会议文件/
-.codex/
-docs/
+docs/superpowers/
 skills/
-
-# Keep implementation decisions and reusable research-skill assets versioned.
-!docs/
-docs/*
-!docs/superpowers/
-!docs/superpowers/specs/
-!docs/superpowers/specs/*.md
-!docs/superpowers/plans/
-!docs/superpowers/plans/*.md
-!docs/SKILL_DEVELOPMENT_STANDARD.md
